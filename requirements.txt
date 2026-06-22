@@ -1,0 +1,8 @@
+# requirements.txt
+opencv-python
+face_recognition
+Pillow
+numpy
+pandas
+matplotlib
+openpyxl
